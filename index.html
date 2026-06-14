@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Coming Soon</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #ffffff;
+        color: #111;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        overflow: hidden;
+    }
+
+    .container {
+        text-align: center;
+        max-width: 600px;
+        padding: 40px;
+    }
+
+    .badge {
+        display: inline-block;
+        padding: 8px 14px;
+        border: 1px solid #e5e5e5;
+        border-radius: 999px;
+        font-size: 12px;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        color: #444;
+        margin-bottom: 18px;
+
+        animation: floatText 3s ease-in-out infinite;
+    }
+
+    h1 {
+        font-size: 26px;
+        font-weight: 600;
+        margin: 10px 0;
+
+        animation: slideFade 3.5s ease-in-out infinite;
+    }
+
+    p {
+        font-size: 14px;
+        color: #555;
+        line-height: 1.6;
+
+        animation: fadeUp 4s ease-in-out infinite;
+    }
+
+    .loader-wrap {
+        margin: 35px auto 0;
+        width: 80px;
+        height: 80px;
+        position: relative;
+    }
+
+    .ring {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+        border: 2px solid #eee;
+        animation: pulse 1.8s ease-in-out infinite;
+    }
+
+    .arc {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+        border: 2px solid transparent;
+        border-top: 2px solid #111;
+        border-right: 2px solid #111;
+        animation: spin 1s linear infinite;
+    }
+
+    .dot {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 10px;
+        height: 10px;
+        background: #111;
+        border-radius: 50%;
+        transform: translate(-50%, -50%);
+        animation: glow 1.2s ease-in-out infinite;
+    }
+
+    .footer {
+        margin-top: 25px;
+        font-size: 12px;
+        color: #888;
+        animation: floatText 2.8s ease-in-out infinite;
+    }
+
+    /* ===== TEXT ANIMATIONS ===== */
+
+    @keyframes floatText {
+        0%, 100% { transform: translateY(0); opacity: 0.8; }
+        50% { transform: translateY(-6px); opacity: 1; }
+    }
+
+    @keyframes slideFade {
+        0% { transform: translateX(-10px); opacity: 0.6; }
+        50% { transform: translateX(0px); opacity: 1; }
+        100% { transform: translateX(10px); opacity: 0.6; }
+    }
+
+    @keyframes fadeUp {
+        0% { transform: translateY(6px); opacity: 0.5; }
+        50% { transform: translateY(0px); opacity: 1; }
+        100% { transform: translateY(-6px); opacity: 0.5; }
+    }
+
+    /* ===== LOADER ANIMATIONS ===== */
+
+    @keyframes spin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+    }
+
+    @keyframes pulse {
+        0%, 100% { transform: scale(1); opacity: 0.6; }
+        50% { transform: scale(1.15); opacity: 1; }
+    }
+
+    @keyframes glow {
+        0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 0.6; }
+        50% { transform: translate(-50%, -50%) scale(1.4); opacity: 1; }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="badge">Status</div>
+
+    <h1>Professional Education is not available yet.</h1>
+
+    <p>
+        This section is currently under development. New learning materials will be released soon.
+    </p>
+
+    <div class="loader-wrap">
+        <div class="ring"></div>
+        <div class="arc"></div>
+        <div class="dot"></div>
+    </div>
+
+    <div class="footer">Coming Soon</div>
+</div>
+
+</body>
+</html>
